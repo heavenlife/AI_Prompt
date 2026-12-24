@@ -50,6 +50,11 @@
       "category_id": "cgi-advertising",
       "category_name": "CGI Advertising",
       "order": 9
+    },
+    {
+      "category_id": "fashion-editorial",
+      "category_name": "Fashion / Editorial",
+      "order": 10
     }
   ],
   "prompts": [
